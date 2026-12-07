@@ -1,2 +1,76 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1f3a"><title>ALA STM32 Learning Lab</title><style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,sans-serif;background:linear-gradient(145deg,#08182d,#0b1f3a);color:#edf4fb;min-height:100vh}header,footer{padding:24px 6vw;border-bottom:1px solid #ffffff20}.brand{font-weight:800;letter-spacing:.08em}.brand span,.eyebrow,b{color:#35c6b0}main{max-width:1050px;margin:auto;padding:10vh 24px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;max-width:850px;margin:18px 0}p{color:#a9bbce;max-width:700px;font-size:1.1rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:45px}.card{padding:20px;border:1px solid #ffffff20;background:#132d4d;border-radius:14px}.card b{display:block;font-size:1.15rem}.card small{color:#a9bbce}footer{border-top:1px solid #ffffff20;border-bottom:0;color:#a9bbce}</style></head><body><header><div class="brand">ALA<span>.</span> LEARNING LAB</div></header><main><div class="eyebrow">Learn · Build · Document · Share</div><h1>Build your embedded systems skills, one module at a time.</h1><p>ALA STM32 Learning Lab is a structured learning and portfolio environment for practical STM32 development, from the first GPIO experiment to integrated embedded projects.</p><section class="grid"><article class="card"><b>01–04 · Foundations</b><small>Introduction, development environment, GPIO and EXTI</small></article><article class="card"><b>05–08 · Control</b><small>Timers, UART, ADC and PWM</small></article><article class="card"><b>09–11 · Peripherals</b><small>I2C, SPI and encoder interfaces</small></article><article class="card"><b>12 · Integration</b><small>Bring peripherals together in a practical project</small></article></section><h2>Learning by doing</h2><p>Each module will include theory, guided procedures, examples, exercises at multiple levels, extension tasks and portfolio submission guidance.</p></main><footer>© ALA · STM32 Learning Lab · Project under development</footer></body></html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta name="description" content="ALA STM32 Learning Lab - Learn, build and document embedded systems projects.">
+  <title>ALA STM32 Learning Lab</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">ALA</span><span>STM32<br><small>LEARNING LAB</small></span></a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link active" href="#overview" data-view="overview">⌂ <span>Tổng quan</span></a>
+      <a class="nav-link" href="#curriculum" data-view="curriculum">▦ <span>Chương trình học</span></a>
+      <a class="nav-link" href="#portfolio" data-view="portfolio">▤ <span>Learning Portfolio</span></a>
+      <a class="nav-link" href="#about" data-view="about">ⓘ <span>Giới thiệu</span></a>
+    </nav>
+    <div class="sidebar-bottom"><span class="status-dot"></span> Prototype · v0.1</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-button" id="menuButton" aria-label="Toggle navigation">☰</button>
+      <div class="breadcrumb">ALA / <strong id="breadcrumbCurrent">Tổng quan</strong></div>
+      <button class="theme-button" id="themeButton" aria-label="Toggle theme">☼ Giao diện</button>
+    </header>
+
+    <section class="view active" id="overview">
+      <div class="hero">
+        <div class="eyebrow">LEARN · BUILD · DOCUMENT · SHARE</div>
+        <h1>Master the fundamentals.<br><span>Build real systems.</span></h1>
+        <p>Không chỉ học lý thuyết. Hãy thực hành, kiểm chứng và lưu lại quá trình phát triển các hệ thống nhúng STM32 của bạn.</p>
+        <a class="button primary" href="#curriculum" data-view="curriculum">Khám phá chương trình <span>→</span></a>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="chip-visual"><div class="chip-core">STM32<br><small>ARM</small></div></div>
+      </div>
+      <div class="stats">
+        <article class="stat-card"><span class="stat-icon">▦</span><div><strong>12</strong><small>Learning modules</small></div></article>
+        <article class="stat-card"><span class="stat-icon">⌘</span><div><strong>3</strong><small>Exercise levels</small></div></article>
+        <article class="stat-card"><span class="stat-icon">⌁</span><div><strong>1</strong><small>Integrated project path</small></div></article>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">YOUR LEARNING PATH</div><h2>Bắt đầu từ đâu?</h2></div><a href="#curriculum" data-view="curriculum">Xem tất cả module →</a></div>
+      <div class="module-grid" id="featuredModules"></div>
+      <div class="notice"><strong>Technical baseline</strong><p>Định hướng thực hành với STM32CubeIDE, STM32CubeMX và HAL. Board, MCU, sơ đồ chân và phiên bản công cụ sẽ được xác nhận trong từng bài thực hành trước khi phát hành.</p></div>
+    </section>
+
+    <section class="view" id="curriculum">
+      <div class="page-heading"><div class="eyebrow">CURRICULUM</div><h1>Chương trình học</h1><p>12 module theo lộ trình từ nền tảng GPIO đến dự án tích hợp.</p></div>
+      <div class="filters"><input id="moduleSearch" type="search" placeholder="Tìm module hoặc ngoại vi..." aria-label="Tìm module"><select id="categoryFilter" aria-label="Lọc nhóm"><option value="all">Tất cả nhóm</option><option value="foundation">Foundation</option><option value="control">Control</option><option value="communication">Communication</option><option value="integration">Integration</option></select></div>
+      <div class="module-grid" id="allModules"></div>
+    </section>
+
+    <section class="view" id="moduleDetail">
+      <button class="back-link" id="backToModules">← Quay lại chương trình học</button>
+      <div id="moduleContent"></div>
+    </section>
+
+    <section class="view" id="portfolio">
+      <div class="page-heading"><div class="eyebrow">LEARNING PORTFOLIO</div><h1>Learning Portfolio</h1><p>Ghi nhận quá trình học tập, kết quả thực hành và minh chứng kỹ thuật.</p></div>
+      <div class="portfolio-grid">
+        <article class="panel"><div class="eyebrow">PERSONAL RECORD</div><h2>Hồ sơ học tập</h2><p>Phiên bản prototype hiện chưa có tài khoản hoặc cơ sở dữ liệu. Dữ liệu nhập tại đây chưa được đồng bộ lên máy chủ.</p><label>Họ và tên<input placeholder="Nhập họ tên"></label><label>Lớp / nhóm<input placeholder="Ví dụ: 26CK111"></label><button class="button primary" id="saveProfile">Lưu tạm trên trình duyệt</button><p class="helper" id="profileMessage">Thông tin chỉ lưu trong localStorage của trình duyệt này.</p></article>
+        <article class="panel"><div class="eyebrow">SUBMISSION CHECKLIST</div><h2>Minh chứng cần chuẩn bị</h2><ul class="check-list"><li>Ảnh đấu nối và phần cứng thực tế</li><li>Source code STM32CubeIDE</li><li>Video hoặc ảnh kết quả chạy thử</li><li>Nhận xét, lỗi gặp phải và cách khắc phục</li></ul></article>
+      </div>
+    </section>
+
+    <section class="view" id="about">
+      <div class="page-heading"><div class="eyebrow">ABOUT ALA</div><h1>Learn by engineering.</h1><p>ALA STM32 Learning Lab là không gian học tập và lưu trữ sản phẩm thực hành về hệ thống nhúng.</p></div>
+      <div class="panel"><h2>Nguyên tắc phát triển nội dung</h2><ol><li>Kiến thức đi cùng quy trình thực hành có thể kiểm chứng.</li><li>Mỗi ví dụ phải nêu rõ MCU, board, clock, pin mapping và cấu hình ngoại vi.</li><li>Code minh họa cần được build và test trên phần cứng trước khi đánh dấu hoàn tất.</li><li>Sinh viên lưu lại source code, kết quả và quá trình debug trong portfolio.</li></ol><p class="helper">Prototype v0.1 — nội dung hiện là khung chương trình, chưa phải giáo trình hoàn chỉnh.</p></div>
+    </section>
+
+    <footer>© ALA · STM32 Learning Lab <span>Built for learning and engineering practice.</span></footer>
+  </main>
+</body>
+</html>
